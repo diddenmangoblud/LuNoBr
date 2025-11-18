@@ -12,9 +12,10 @@ namespace Samenspelen
 		public static int[] mango = new int[] { 21, 41, 67 };
 		public static int i;
 		static void Main(string[] args)
+		
 		{
 			didel();
-
+			Console.WriteLine("idk");
 		}
 		public static void didel()
 		{
